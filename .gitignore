@@ -1,0 +1,12 @@
+.DS_Store
+/.build
+/.swiftpm
+/xcuserdata
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+/*.xcworkspace
+!/NetBar.xcworkspace/
+/dmg_tmp/
+*.dmg
